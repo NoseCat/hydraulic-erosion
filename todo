@@ -1,0 +1,17 @@
+Step 0
+Figure out noise more precisly
+
+Step 1
+figure rain brush
+Understand the algorithm
+Note: to form rivers we need way longer of a life time and way more droplets
+
+Step 2
+Is threshold needed?
+figure out thinning
+
+Overall:
+Fix absoulute paths
+
+Watch Sebastian Lague video
+look up Beyer 2015

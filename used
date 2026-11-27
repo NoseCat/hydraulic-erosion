@@ -1,0 +1,9 @@
+Base image working lib
+dotnet add package SixLabors.ImageSharp
+dotnet add package SixLabors.ImageSharp.Drawing
+
+Noise generation
+dotnet add package Tedd.FastNoise
+
+Skeletolizaton/thinning
+dotnet add package Accord.Imaging
